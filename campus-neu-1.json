@@ -256,6 +256,12 @@
     "buch_id": "campus-neu-1-b",
     "name": "Lektion 17",
     "reihenfolge": 17
+   },
+   {
+    "lektion_id": "campus-neu-1-b-l3",
+    "buch_id": "campus-neu-1-b",
+    "name": "Lektion 3",
+    "reihenfolge": 3
    }
   ],
   "unterlektionen": [
@@ -702,6 +708,12 @@
     "lektion_id": "campus-neu-1-b-l17",
     "name": "Wiederholungswörter",
     "reihenfolge": 2
+   },
+   {
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "lektion_id": "campus-neu-1-b-l3",
+    "name": "Lernwörter",
+    "reihenfolge": 1
    }
   ],
   "vokabeln": [
@@ -6965,6 +6977,72 @@
     "geaendert_am": "2026-12-19T00:00:00.000Z"
    },
    {
+    "vokabel_id": "campus-neu-1-b-l28-lw-022",
+    "lektion_id": "campus-neu-1-b-l28",
+    "unterlektion_id": "campus-neu-1-b-l28-lw",
+    "fremdsprache": "āmittere, āmittō, āmīsī",
+    "deutsch": "aufgeben, verlieren",
+    "hinweis": "mittere",
+    "buchseite": 209,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l28-lw-023",
+    "lektion_id": "campus-neu-1-b-l28",
+    "unterlektion_id": "campus-neu-1-b-l28-lw",
+    "fremdsprache": "trahere, trahō, trāxī",
+    "deutsch": "schleppen, ziehen",
+    "hinweis": "sub-trahieren",
+    "buchseite": 209,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l28-lw-024",
+    "lektion_id": "campus-neu-1-b-l28",
+    "unterlektion_id": "campus-neu-1-b-l28-lw",
+    "fremdsprache": "respondēre, respondeō, respondī",
+    "deutsch": "antworten",
+    "hinweis": null,
+    "buchseite": 209,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l28-lw-025",
+    "lektion_id": "campus-neu-1-b-l28",
+    "unterlektion_id": "campus-neu-1-b-l28-lw",
+    "fremdsprache": "enim (nachgestellt)",
+    "deutsch": "nämlich, denn",
+    "hinweis": null,
+    "buchseite": 209,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l28-lw-026",
+    "lektion_id": "campus-neu-1-b-l28",
+    "unterlektion_id": "campus-neu-1-b-l28-lw",
+    "fremdsprache": "rīdēre, rīdeō, rīsī",
+    "deutsch": "lachen, auslachen",
+    "hinweis": "f. rire, i. ridere",
+    "buchseite": 209,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l28-lw-027",
+    "lektion_id": "campus-neu-1-b-l28",
+    "unterlektion_id": "campus-neu-1-b-l28-lw",
+    "fremdsprache": "praestāre, praestō, praestitī m. Akk.",
+    "deutsch": "gewähren, leisten, zeigen",
+    "hinweis": "stāre",
+    "buchseite": 209,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
     "vokabel_id": "campus-neu-1-b-l29-wh-001",
     "lektion_id": "campus-neu-1-b-l29",
     "unterlektion_id": "campus-neu-1-b-l29-wh",
@@ -10414,6 +10492,149 @@
     "fremdsprache": "posse, possum",
     "deutsch": "können",
     "hinweis": "esse",
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-001",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "hīc Adv.",
+    "deutsch": "hier",
+    "hinweis": null,
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-002",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "dominus",
+    "deutsch": "der Herr",
+    "hinweis": null,
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-003",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "ibī Adv.",
+    "deutsch": "dort",
+    "hinweis": null,
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-004",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "sedēre",
+    "deutsch": "sitzen",
+    "hinweis": "e. to sit, i. sedere",
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-005",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "sed",
+    "deutsch": "aber, sondern",
+    "hinweis": null,
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-006",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "respondēre",
+    "deutsch": "antworten",
+    "hinweis": "Kor-respondenz",
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-007",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "quis?",
+    "deutsch": "wer?",
+    "hinweis": "Quiz",
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-008",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "augēre",
+    "deutsch": "vergrößern, vermehren",
+    "hinweis": "Auktion",
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-009",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "neque",
+    "deutsch": "und nicht, auch nicht",
+    "hinweis": null,
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-010",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "neque … neque",
+    "deutsch": "weder … noch",
+    "hinweis": null,
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-011",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "terrēre",
+    "deutsch": "erschrecken",
+    "hinweis": "Terrorist, e. terror, f. terreur",
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-012",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "lingua",
+    "deutsch": "die Sprache, die Rede",
+    "hinweis": "e. language, f. langue, i. lingua, s. lengua",
+    "buchseite": null,
+    "erstellt_am": "2026-12-19T00:00:00.000Z",
+    "geaendert_am": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "vokabel_id": "campus-neu-1-b-l3-lw-013",
+    "lektion_id": "campus-neu-1-b-l3",
+    "unterlektion_id": "campus-neu-1-b-l3-lw",
+    "fremdsprache": "nam",
+    "deutsch": "denn, nämlich",
+    "hinweis": null,
     "buchseite": null,
     "erstellt_am": "2026-12-19T00:00:00.000Z",
     "geaendert_am": "2026-12-19T00:00:00.000Z"
